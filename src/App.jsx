@@ -40,7 +40,7 @@ I promise to love you forever ❤️`;
     if (entered) {
       const interval = setInterval(() => {
         setIndex((prev) => (prev + 1) % images.length);
-      }, 2500);
+      }, 4000);
       return () => clearInterval(interval);
     }
   }, [entered]);
